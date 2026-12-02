@@ -1,0 +1,13 @@
+{
+  "name": "juego-adivinanzas",
+  "version": "1.0.0",
+  "description": "API REST para administrar partidas de un juego de adivinanzas (número del 1 al 10)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
